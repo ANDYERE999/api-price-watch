@@ -3518,6 +3518,22 @@
           "cache_read_per_million": 0.03,
           "cache_write_per_million": 0.3,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.0,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.09999999999999999,
+          "cache_write_per_million": 1.25,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 0.25,
+          "output_per_million": 1.25,
+          "cache_read_per_million": 0.03,
+          "cache_write_per_million": 0.3,
+          "request_price": null
         }
       ]
     },
@@ -8958,6 +8974,22 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 15.0,
+          "output_per_million": 75.0,
+          "cache_read_per_million": 1.5,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 15.0,
+          "output_per_million": 75.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -10497,6 +10529,14 @@
           "output_per_million": 5.5,
           "cache_read_per_million": 0.11000000000000001,
           "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.1,
+          "output_per_million": 5.5,
+          "cache_read_per_million": 0.11000000000000001,
+          "cache_write_per_million": 1.375,
           "request_price": null
         }
       ]
@@ -70086,6 +70126,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 0.81,
+          "output_per_million": 6.749999999999731,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -70174,6 +70222,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 0.81,
+          "output_per_million": 6.749999999999731,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -70191,6 +70247,14 @@
           "captured_at": "2026-08-24T14:58:08Z",
           "input_per_million": 0.69,
           "output_per_million": 5.74999999999977,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 0.81,
+          "output_per_million": 6.749999999999731,
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
@@ -72890,6 +72954,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": 0.17600000000000002
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": null,
+          "output_per_million": null,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": 0.21600000000000003
         }
       ]
     },
@@ -72950,6 +73022,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": 0.2
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": null,
+          "output_per_million": null,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": 0.21600000000000003
         }
       ]
     },
@@ -72970,6 +73050,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": 0.184
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": null,
+          "output_per_million": null,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": 0.21600000000000003
         }
       ]
     },
@@ -78286,6 +78374,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 0.27,
+          "output_per_million": 1.08,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -78374,6 +78470,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 0.27,
+          "output_per_million": 1.08,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -78391,6 +78495,14 @@
           "captured_at": "2026-08-24T14:58:08Z",
           "input_per_million": 0.22999999999999998,
           "output_per_million": 0.9199999999999999,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 0.27,
+          "output_per_million": 1.08,
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
@@ -81130,6 +81242,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 0.81,
+          "output_per_million": 6.7499973,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -81190,6 +81310,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 0.81,
+          "output_per_million": 6.7499973,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -81207,6 +81335,14 @@
           "captured_at": "2026-08-24T14:58:08Z",
           "input_per_million": 0.69,
           "output_per_million": 5.749997699999999,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 0.81,
+          "output_per_million": 6.7499973,
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
@@ -81526,6 +81662,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 0.81,
+          "output_per_million": 6.7554,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -81586,6 +81730,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 0.81,
+          "output_per_million": 6.7554,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -81603,6 +81755,14 @@
           "captured_at": "2026-08-24T14:58:08Z",
           "input_per_million": 0.69,
           "output_per_million": 5.754599999999999,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 0.81,
+          "output_per_million": 6.7554,
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
@@ -86858,6 +87018,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 3.375,
+          "output_per_million": 27.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -86938,6 +87106,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 3.375,
+          "output_per_million": 27.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -86955,6 +87131,14 @@
           "captured_at": "2026-08-24T14:58:08Z",
           "input_per_million": 2.875,
           "output_per_million": 23.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 3.375,
+          "output_per_million": 27.0,
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
@@ -89694,6 +89878,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 3.402,
+          "output_per_million": 27.216,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -89754,6 +89946,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 3.402,
+          "output_per_million": 27.216,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -89771,6 +89971,14 @@
           "captured_at": "2026-08-24T14:58:08Z",
           "input_per_million": 2.8979999999999997,
           "output_per_million": 23.183999999999997,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 3.402,
+          "output_per_million": 27.216,
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
@@ -90062,6 +90270,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 3.375,
+          "output_per_million": 27.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -90122,6 +90338,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 3.375,
+          "output_per_million": 27.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -90139,6 +90363,14 @@
           "captured_at": "2026-08-24T14:58:08Z",
           "input_per_million": 2.875,
           "output_per_million": 23.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 3.375,
+          "output_per_million": 27.0,
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
@@ -90167,6 +90399,14 @@
           "captured_at": "2026-11-21T07:19:54Z",
           "input_per_million": 2.75,
           "output_per_million": 22.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 3.375,
+          "output_per_million": 27.0,
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
@@ -90210,6 +90450,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 3.375,
+          "output_per_million": 27.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -90227,6 +90475,14 @@
           "captured_at": "2026-08-24T14:58:08Z",
           "input_per_million": 2.875,
           "output_per_million": 23.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 3.375,
+          "output_per_million": 27.0,
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
@@ -97922,6 +98178,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 202.5,
+          "output_per_million": 810.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -97962,6 +98226,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 202.5,
+          "output_per_million": 810.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -97979,6 +98251,14 @@
           "captured_at": "2026-08-24T14:58:08Z",
           "input_per_million": 172.5,
           "output_per_million": 690.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 202.5,
+          "output_per_million": 810.0,
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
@@ -98030,6 +98310,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": 0.5060000000000001
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": null,
+          "output_per_million": null,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": 0.6210000000000001
         }
       ]
     },
@@ -98070,6 +98358,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": 0.5750000000000001
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": null,
+          "output_per_million": null,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": 0.6210000000000001
         }
       ]
     },
@@ -98090,6 +98386,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": 0.529
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": null,
+          "output_per_million": null,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": 0.6210000000000001
         }
       ]
     },
@@ -99098,6 +99402,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 202.5,
+          "output_per_million": 810.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -99138,6 +99450,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 202.5,
+          "output_per_million": 810.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -99155,6 +99475,14 @@
           "captured_at": "2026-08-24T14:58:08Z",
           "input_per_million": 172.5,
           "output_per_million": 690.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 202.5,
+          "output_per_million": 810.0,
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
@@ -99246,6 +99574,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 0.675,
+          "output_per_million": 4.050000000000001,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -99314,6 +99650,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 0.675,
+          "output_per_million": 4.050000000000001,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -99331,6 +99675,14 @@
           "captured_at": "2026-08-24T14:58:08Z",
           "input_per_million": 0.575,
           "output_per_million": 3.4499999999999997,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 0.675,
+          "output_per_million": 4.050000000000001,
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
@@ -99582,6 +99934,14 @@
           "cache_read_per_million": 0.44000000000000006,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 32.400000000000006,
+          "cache_read_per_million": 0.54,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -99650,6 +100010,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 32.400000000000006,
+          "cache_read_per_million": 0.54,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -99668,6 +100036,14 @@
           "input_per_million": 4.6,
           "output_per_million": 27.599999999999998,
           "cache_read_per_million": 0.45999999999999996,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 32.400000000000006,
+          "cache_read_per_million": 0.54,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -99770,6 +100146,14 @@
           "cache_read_per_million": 0.44000000000000006,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 32.400000000000006,
+          "cache_read_per_million": 0.54,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -99810,6 +100194,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 32.400000000000006,
+          "cache_read_per_million": 0.54,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -99828,6 +100220,14 @@
           "input_per_million": 4.6,
           "output_per_million": 27.599999999999998,
           "cache_read_per_million": 0.45999999999999996,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 32.400000000000006,
+          "cache_read_per_million": 0.54,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -99918,6 +100318,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 32.400000000000006,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -99958,6 +100366,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 32.400000000000006,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -99975,6 +100391,14 @@
           "captured_at": "2026-08-24T14:58:08Z",
           "input_per_million": 4.6,
           "output_per_million": 27.599999999999998,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 32.400000000000006,
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
@@ -100046,6 +100470,14 @@
           "cache_read_per_million": 0.33000000000000007,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.050000000000001,
+          "output_per_million": 24.3,
+          "cache_read_per_million": 0.4050000000000001,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -100086,6 +100518,14 @@
           "cache_read_per_million": 0.375,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.050000000000001,
+          "output_per_million": 24.3,
+          "cache_read_per_million": 0.4050000000000001,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -100104,6 +100544,14 @@
           "input_per_million": 3.4499999999999997,
           "output_per_million": 20.7,
           "cache_read_per_million": 0.345,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.050000000000001,
+          "output_per_million": 24.3,
+          "cache_read_per_million": 0.4050000000000001,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -100306,6 +100754,14 @@
           "cache_read_per_million": 0.33000000000000007,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.050000000000001,
+          "output_per_million": 20.25,
+          "cache_read_per_million": 0.4050000000000001,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -100326,6 +100782,14 @@
           "cache_read_per_million": 0.375,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.050000000000001,
+          "output_per_million": 20.25,
+          "cache_read_per_million": 0.4050000000000001,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -100344,6 +100808,14 @@
           "input_per_million": 3.4499999999999997,
           "output_per_million": 17.25,
           "cache_read_per_million": 0.345,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.050000000000001,
+          "output_per_million": 20.25,
+          "cache_read_per_million": 0.4050000000000001,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -100546,6 +101018,14 @@
           "cache_read_per_million": 0.16500000000000004,
           "cache_write_per_million": 0.8250000000000001,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.0250000000000004,
+          "output_per_million": 10.125,
+          "cache_read_per_million": 0.20250000000000004,
+          "cache_write_per_million": 1.0125000000000002,
+          "request_price": null
         }
       ]
     },
@@ -100566,6 +101046,14 @@
           "cache_read_per_million": 0.1875,
           "cache_write_per_million": 0.9375,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.0250000000000004,
+          "output_per_million": 10.125,
+          "cache_read_per_million": 0.20250000000000004,
+          "cache_write_per_million": 1.0125000000000002,
+          "request_price": null
         }
       ]
     },
@@ -100585,6 +101073,14 @@
           "output_per_million": 8.625,
           "cache_read_per_million": 0.1725,
           "cache_write_per_million": 0.8624999999999999,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.0250000000000004,
+          "output_per_million": 10.125,
+          "cache_read_per_million": 0.20250000000000004,
+          "cache_write_per_million": 1.0125000000000002,
           "request_price": null
         }
       ]
@@ -100794,6 +101290,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.35,
+          "output_per_million": 8.100000000000001,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -100882,6 +101386,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.35,
+          "output_per_million": 8.100000000000001,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -100899,6 +101411,14 @@
           "captured_at": "2026-08-24T14:58:08Z",
           "input_per_million": 1.15,
           "output_per_million": 6.8999999999999995,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.35,
+          "output_per_million": 8.100000000000001,
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
@@ -101030,6 +101550,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.35,
+          "output_per_million": 8.100000000000001,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -101090,6 +101618,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.35,
+          "output_per_million": 8.100000000000001,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -101107,6 +101643,14 @@
           "captured_at": "2026-08-24T14:58:08Z",
           "input_per_million": 1.15,
           "output_per_million": 6.8999999999999995,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.35,
+          "output_per_million": 8.100000000000001,
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
@@ -101178,6 +101722,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.35,
+          "output_per_million": 8.100000000000001,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -101238,6 +101790,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.35,
+          "output_per_million": 8.100000000000001,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -101255,6 +101815,14 @@
           "captured_at": "2026-08-24T14:58:08Z",
           "input_per_million": 1.15,
           "output_per_million": 6.8999999999999995,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.35,
+          "output_per_million": 8.100000000000001,
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
@@ -109250,6 +109818,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 202.5,
+          "output_per_million": 12150.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -109290,6 +109866,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 202.5,
+          "output_per_million": 12150.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -109307,6 +109891,14 @@
           "captured_at": "2026-08-24T14:58:08Z",
           "input_per_million": 172.5,
           "output_per_million": 10350.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 202.5,
+          "output_per_million": 12150.0,
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
@@ -109378,6 +109970,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": 0.5304200000000001
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": null,
+          "output_per_million": null,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": 0.65097
         }
       ]
     },
@@ -109438,6 +110038,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": 0.60275
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": null,
+          "output_per_million": null,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": 0.65097
         }
       ]
     },
@@ -109458,6 +110066,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": 0.55453
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": null,
+          "output_per_million": null,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": 0.65097
         }
       ]
     },
@@ -115570,6 +116186,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 32.400000000000006,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -115638,6 +116262,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 32.400000000000006,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -115655,6 +116287,14 @@
           "captured_at": "2026-08-24T14:58:08Z",
           "input_per_million": 4.6,
           "output_per_million": 27.599999999999998,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 32.400000000000006,
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
@@ -118274,6 +118914,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 32.400000000000006,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -118314,6 +118962,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 32.400000000000006,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -118331,6 +118987,14 @@
           "captured_at": "2026-08-24T14:58:08Z",
           "input_per_million": 4.6,
           "output_per_million": 27.599999999999998,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 32.400000000000006,
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
@@ -185998,6 +186662,14 @@
           "cache_read_per_million": 0.33000000000000007,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.050000000000001,
+          "output_per_million": 20.25,
+          "cache_read_per_million": 0.4050000000000001,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -186018,6 +186690,14 @@
           "cache_read_per_million": 0.375,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.050000000000001,
+          "output_per_million": 20.25,
+          "cache_read_per_million": 0.4050000000000001,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -186036,6 +186716,14 @@
           "input_per_million": 3.4499999999999997,
           "output_per_million": 17.25,
           "cache_read_per_million": 0.345,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.050000000000001,
+          "output_per_million": 20.25,
+          "cache_read_per_million": 0.4050000000000001,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -196154,6 +196842,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.39999999999999997,
+          "cache_write_per_million": 5.0,
+          "request_price": null
         }
       ]
     },
@@ -196173,6 +196869,14 @@
           "output_per_million": 45.0,
           "cache_read_per_million": 1.0,
           "cache_write_per_million": 12.5,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.0,
+          "output_per_million": 30.0,
+          "cache_read_per_million": 0.7999999999999999,
+          "cache_write_per_million": 10.0,
           "request_price": null
         }
       ]
@@ -196394,6 +197098,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.39999999999999997,
+          "cache_write_per_million": 5.0,
+          "request_price": null
         }
       ]
     },
@@ -196413,6 +197125,14 @@
           "output_per_million": 45.0,
           "cache_read_per_million": 1.0,
           "cache_write_per_million": 12.5,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.0,
+          "output_per_million": 30.0,
+          "cache_read_per_million": 0.7999999999999999,
+          "cache_write_per_million": 10.0,
           "request_price": null
         }
       ]
@@ -197674,6 +198394,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.39999999999999997,
+          "cache_write_per_million": 5.0,
+          "request_price": null
         }
       ]
     },
@@ -197693,6 +198421,14 @@
           "output_per_million": 45.0,
           "cache_read_per_million": 1.0,
           "cache_write_per_million": 12.5,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.0,
+          "output_per_million": 30.0,
+          "cache_read_per_million": 0.7999999999999999,
+          "cache_write_per_million": 10.0,
           "request_price": null
         }
       ]
@@ -197994,6 +198730,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.39999999999999997,
+          "cache_write_per_million": 5.0,
+          "request_price": null
         }
       ]
     },
@@ -198013,6 +198757,14 @@
           "output_per_million": 45.0,
           "cache_read_per_million": 1.0,
           "cache_write_per_million": 12.5,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.0,
+          "output_per_million": 30.0,
+          "cache_read_per_million": 0.7999999999999999,
+          "cache_write_per_million": 10.0,
           "request_price": null
         }
       ]
@@ -203874,6 +204626,14 @@
           "cache_read_per_million": 0.22000000000000003,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 27.0,
+          "cache_read_per_million": 0.27,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -203894,6 +204654,14 @@
           "cache_read_per_million": 0.25,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 27.0,
+          "cache_read_per_million": 0.27,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -203912,6 +204680,14 @@
           "input_per_million": 4.6,
           "output_per_million": 23.0,
           "cache_read_per_million": 0.22999999999999998,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 27.0,
+          "cache_read_per_million": 0.27,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -207278,6 +208054,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.39999999999999997,
+          "cache_write_per_million": 5.0,
+          "request_price": null
         }
       ]
     },
@@ -207297,6 +208081,14 @@
           "output_per_million": 45.0,
           "cache_read_per_million": 1.0,
           "cache_write_per_million": 12.5,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.0,
+          "output_per_million": 30.0,
+          "cache_read_per_million": 0.7999999999999999,
+          "cache_write_per_million": 10.0,
           "request_price": null
         }
       ]
@@ -207318,6 +208110,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.39999999999999997,
+          "cache_write_per_million": 5.0,
+          "request_price": null
         }
       ]
     },
@@ -207337,6 +208137,14 @@
           "output_per_million": 45.0,
           "cache_read_per_million": 1.0,
           "cache_write_per_million": 12.5,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.0,
+          "output_per_million": 30.0,
+          "cache_read_per_million": 0.7999999999999999,
+          "cache_write_per_million": 10.0,
           "request_price": null
         }
       ]
@@ -207598,6 +208406,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.39999999999999997,
+          "cache_write_per_million": 5.0,
+          "request_price": null
         }
       ]
     },
@@ -207617,6 +208433,14 @@
           "output_per_million": 45.0,
           "cache_read_per_million": 1.0,
           "cache_write_per_million": 12.5,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.0,
+          "output_per_million": 30.0,
+          "cache_read_per_million": 0.7999999999999999,
+          "cache_write_per_million": 10.0,
           "request_price": null
         }
       ]
@@ -207638,6 +208462,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.39999999999999997,
+          "cache_write_per_million": 5.0,
+          "request_price": null
         }
       ]
     },
@@ -207657,6 +208489,14 @@
           "output_per_million": 45.0,
           "cache_read_per_million": 1.0,
           "cache_write_per_million": 12.5,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.0,
+          "output_per_million": 30.0,
+          "cache_read_per_million": 0.7999999999999999,
+          "cache_write_per_million": 10.0,
           "request_price": null
         }
       ]
@@ -209818,6 +210658,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.39999999999999997,
+          "cache_write_per_million": 5.0,
+          "request_price": null
         }
       ]
     },
@@ -209837,6 +210685,14 @@
           "output_per_million": 45.0,
           "cache_read_per_million": 1.0,
           "cache_write_per_million": 12.5,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.0,
+          "output_per_million": 30.0,
+          "cache_read_per_million": 0.7999999999999999,
+          "cache_write_per_million": 10.0,
           "request_price": null
         }
       ]
@@ -209898,6 +210754,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.39999999999999997,
+          "cache_write_per_million": 5.0,
+          "request_price": null
         }
       ]
     },
@@ -209917,6 +210781,14 @@
           "output_per_million": 45.0,
           "cache_read_per_million": 1.0,
           "cache_write_per_million": 12.5,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.0,
+          "output_per_million": 30.0,
+          "cache_read_per_million": 0.7999999999999999,
+          "cache_write_per_million": 10.0,
           "request_price": null
         }
       ]
@@ -212082,6 +212954,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.25,
+          "output_per_million": 2.5,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -212100,6 +212980,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.5,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.39999999999999997,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -212122,6 +213010,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.25,
+          "output_per_million": 2.5,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -212140,6 +213036,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.5,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.39999999999999997,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -212242,6 +213146,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.25,
+          "output_per_million": 2.5,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -212260,6 +213172,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.5,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.39999999999999997,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -212498,6 +213418,14 @@
           "cache_read_per_million": 0.19999999999999998,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.0,
+          "output_per_million": 6.0,
+          "cache_read_per_million": 0.3,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -212516,6 +213444,14 @@
           "input_per_million": 2.0,
           "output_per_million": 4.0,
           "cache_read_per_million": 0.39999999999999997,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 12.0,
+          "cache_read_per_million": 0.6,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -212898,6 +213834,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.25,
+          "output_per_million": 2.5,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -212916,6 +213860,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.5,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.39999999999999997,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -212978,6 +213930,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.25,
+          "output_per_million": 2.5,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -212996,6 +213956,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.5,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.39999999999999997,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -213018,6 +213986,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.25,
+          "output_per_million": 2.5,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -213036,6 +214012,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.5,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.39999999999999997,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -213058,6 +214042,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.25,
+          "output_per_million": 2.5,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -213076,6 +214068,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.5,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.39999999999999997,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -213138,6 +214138,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.25,
+          "output_per_million": 2.5,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -213156,6 +214164,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.5,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.39999999999999997,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -213218,6 +214234,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.0,
+          "output_per_million": 6.0,
+          "cache_read_per_million": 0.3,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -213236,6 +214260,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 12.0,
+          "cache_read_per_million": 0.6,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -213498,6 +214530,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.0,
+          "output_per_million": 6.0,
+          "cache_read_per_million": 0.3,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -213516,6 +214556,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 12.0,
+          "cache_read_per_million": 0.6,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -214198,6 +215246,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.25,
+          "output_per_million": 2.5,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -214216,6 +215272,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.5,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.39999999999999997,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -214278,6 +215342,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.25,
+          "output_per_million": 2.5,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -214296,6 +215368,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.5,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.39999999999999997,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -214318,6 +215398,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.25,
+          "output_per_million": 2.5,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -214336,6 +215424,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.5,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.39999999999999997,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -214358,6 +215454,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.25,
+          "output_per_million": 2.5,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -214376,6 +215480,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.5,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.39999999999999997,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -214438,6 +215550,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.25,
+          "output_per_million": 2.5,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -214456,6 +215576,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.5,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.39999999999999997,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -214518,6 +215646,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.0,
+          "output_per_million": 6.0,
+          "cache_read_per_million": 0.3,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -214536,6 +215672,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 12.0,
+          "cache_read_per_million": 0.6,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -214798,6 +215942,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.0,
+          "output_per_million": 6.0,
+          "cache_read_per_million": 0.3,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -214816,6 +215968,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 12.0,
+          "cache_read_per_million": 0.6,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -215198,6 +216358,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.25,
+          "output_per_million": 2.5,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -215216,6 +216384,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.5,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.39999999999999997,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -215278,6 +216454,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.25,
+          "output_per_million": 2.5,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -215296,6 +216480,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.5,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.39999999999999997,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -215318,6 +216510,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.25,
+          "output_per_million": 2.5,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -215336,6 +216536,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.5,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.39999999999999997,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -215358,6 +216566,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.25,
+          "output_per_million": 2.5,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -215376,6 +216592,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.5,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.39999999999999997,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -215438,6 +216662,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.25,
+          "output_per_million": 2.5,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -215456,6 +216688,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.5,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.39999999999999997,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -215518,6 +216758,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.0,
+          "output_per_million": 6.0,
+          "cache_read_per_million": 0.3,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -215536,6 +216784,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 12.0,
+          "cache_read_per_million": 0.6,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -215798,6 +217054,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.0,
+          "output_per_million": 6.0,
+          "cache_read_per_million": 0.3,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -215816,6 +217080,14 @@
           "input_per_million": 4.0,
           "output_per_million": 12.0,
           "cache_read_per_million": 1.0,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 12.0,
+          "cache_read_per_million": 0.6,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -220910,6 +222182,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.39999999999999997,
+          "cache_write_per_million": 5.0,
+          "request_price": null
         }
       ]
     },
@@ -220929,6 +222209,14 @@
           "output_per_million": 45.0,
           "cache_read_per_million": 1.0,
           "cache_write_per_million": 12.5,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.0,
+          "output_per_million": 30.0,
+          "cache_read_per_million": 0.7999999999999999,
+          "cache_write_per_million": 10.0,
           "request_price": null
         }
       ]
@@ -220950,6 +222238,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.39999999999999997,
+          "cache_write_per_million": 5.0,
+          "request_price": null
         }
       ]
     },
@@ -220969,6 +222265,14 @@
           "output_per_million": 45.0,
           "cache_read_per_million": 1.0,
           "cache_write_per_million": 12.5,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.0,
+          "output_per_million": 30.0,
+          "cache_read_per_million": 0.7999999999999999,
+          "cache_write_per_million": 10.0,
           "request_price": null
         }
       ]
@@ -221070,6 +222374,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.39999999999999997,
+          "cache_write_per_million": 5.0,
+          "request_price": null
         }
       ]
     },
@@ -221089,6 +222401,14 @@
           "output_per_million": 45.0,
           "cache_read_per_million": 1.0,
           "cache_write_per_million": 12.5,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.0,
+          "output_per_million": 30.0,
+          "cache_read_per_million": 0.7999999999999999,
+          "cache_write_per_million": 10.0,
           "request_price": null
         }
       ]
@@ -221110,6 +222430,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.39999999999999997,
+          "cache_write_per_million": 5.0,
+          "request_price": null
         }
       ]
     },
@@ -221129,6 +222457,14 @@
           "output_per_million": 45.0,
           "cache_read_per_million": 1.0,
           "cache_write_per_million": 12.5,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.0,
+          "output_per_million": 30.0,
+          "cache_read_per_million": 0.7999999999999999,
+          "cache_write_per_million": 10.0,
           "request_price": null
         }
       ]
@@ -224086,6 +225422,14 @@
         {
           "captured_at": "2026-10-31T21:41:28Z",
           "input_per_million": 1.85,
+          "output_per_million": null,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.96,
           "output_per_million": null,
           "cache_read_per_million": null,
           "cache_write_per_million": null,
@@ -228510,6 +229854,14 @@
           "cache_read_per_million": 0.22000000000000003,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 27.0,
+          "cache_read_per_million": 0.27,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -228550,6 +229902,14 @@
           "cache_read_per_million": 0.25,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 27.0,
+          "cache_read_per_million": 0.27,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -228568,6 +229928,14 @@
           "input_per_million": 4.6,
           "output_per_million": 23.0,
           "cache_read_per_million": 0.22999999999999998,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 5.4,
+          "output_per_million": 27.0,
+          "cache_read_per_million": 0.27,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -228610,6 +229978,14 @@
           "cache_read_per_million": 0.16500000000000004,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.050000000000001,
+          "output_per_million": 20.25,
+          "cache_read_per_million": 0.20250000000000004,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -228650,6 +230026,14 @@
           "cache_read_per_million": 0.1875,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.050000000000001,
+          "output_per_million": 20.25,
+          "cache_read_per_million": 0.20250000000000004,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -228668,6 +230052,14 @@
           "input_per_million": 3.4499999999999997,
           "output_per_million": 17.25,
           "cache_read_per_million": 0.1725,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.050000000000001,
+          "output_per_million": 20.25,
+          "cache_read_per_million": 0.20250000000000004,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -228710,6 +230102,14 @@
           "cache_read_per_million": 0.33000000000000007,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.100000000000001,
+          "output_per_million": 40.5,
+          "cache_read_per_million": 0.4050000000000001,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -228750,6 +230150,14 @@
           "cache_read_per_million": 0.375,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.100000000000001,
+          "output_per_million": 40.5,
+          "cache_read_per_million": 0.4050000000000001,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -228768,6 +230176,14 @@
           "input_per_million": 6.8999999999999995,
           "output_per_million": 34.5,
           "cache_read_per_million": 0.345,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.100000000000001,
+          "output_per_million": 40.5,
+          "cache_read_per_million": 0.4050000000000001,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -229870,6 +231286,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.39999999999999997,
+          "cache_write_per_million": 5.0,
+          "request_price": null
         }
       ]
     },
@@ -229889,6 +231313,14 @@
           "output_per_million": 45.0,
           "cache_read_per_million": 1.0,
           "cache_write_per_million": 12.5,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.0,
+          "output_per_million": 30.0,
+          "cache_read_per_million": 0.7999999999999999,
+          "cache_write_per_million": 10.0,
           "request_price": null
         }
       ]
@@ -229910,6 +231342,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.39999999999999997,
+          "cache_write_per_million": 5.0,
+          "request_price": null
         }
       ]
     },
@@ -229929,6 +231369,14 @@
           "output_per_million": 45.0,
           "cache_read_per_million": 1.0,
           "cache_write_per_million": 12.5,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.0,
+          "output_per_million": 30.0,
+          "cache_read_per_million": 0.7999999999999999,
+          "cache_write_per_million": 10.0,
           "request_price": null
         }
       ]
@@ -230150,6 +231598,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.39999999999999997,
+          "cache_write_per_million": 5.0,
+          "request_price": null
         }
       ]
     },
@@ -230169,6 +231625,14 @@
           "output_per_million": 45.0,
           "cache_read_per_million": 1.0,
           "cache_write_per_million": 12.5,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.0,
+          "output_per_million": 30.0,
+          "cache_read_per_million": 0.7999999999999999,
+          "cache_write_per_million": 10.0,
           "request_price": null
         }
       ]
@@ -230190,6 +231654,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.39999999999999997,
+          "cache_write_per_million": 5.0,
+          "request_price": null
         }
       ]
     },
@@ -230209,6 +231681,14 @@
           "output_per_million": 45.0,
           "cache_read_per_million": 1.0,
           "cache_write_per_million": 12.5,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.0,
+          "output_per_million": 30.0,
+          "cache_read_per_million": 0.7999999999999999,
+          "cache_write_per_million": 10.0,
           "request_price": null
         }
       ]
@@ -230230,6 +231710,14 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.39999999999999997,
+          "cache_write_per_million": 5.0,
+          "request_price": null
         }
       ]
     },
@@ -230249,6 +231737,14 @@
           "output_per_million": 45.0,
           "cache_read_per_million": 1.0,
           "cache_write_per_million": 12.5,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 8.0,
+          "output_per_million": 30.0,
+          "cache_read_per_million": 0.7999999999999999,
+          "cache_write_per_million": 10.0,
           "request_price": null
         }
       ]
@@ -234430,6 +235926,14 @@
           "cache_read_per_million": 0.16000000000000003,
           "cache_write_per_million": 4.0,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 2.4,
+          "output_per_million": 12.0,
+          "cache_read_per_million": 0.12,
+          "cache_write_per_million": 3.0,
+          "request_price": null
         }
       ]
     },
@@ -234450,6 +235954,14 @@
           "cache_read_per_million": 0.08000000000000002,
           "cache_write_per_million": 2.0,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.2,
+          "output_per_million": 6.0,
+          "cache_read_per_million": 0.06,
+          "cache_write_per_million": 1.5,
+          "request_price": null
         }
       ]
     },
@@ -234468,6 +235980,14 @@
           "input_per_million": 1.6,
           "output_per_million": 9.600000000000001,
           "cache_read_per_million": 0.16000000000000003,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.2,
+          "output_per_million": 7.199999999999999,
+          "cache_read_per_million": 0.12,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -234490,6 +236010,14 @@
           "cache_read_per_million": 0.12000000000000002,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 0.8999999999999999,
+          "output_per_million": 4.5,
+          "cache_read_per_million": 0.09,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -234508,6 +236036,14 @@
           "input_per_million": 1.6,
           "output_per_million": 8.0,
           "cache_read_per_million": 0.08000000000000002,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.2,
+          "output_per_million": 6.0,
+          "cache_read_per_million": 0.06,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -234530,6 +236066,14 @@
           "cache_read_per_million": 0.08000000000000002,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.2,
+          "output_per_million": 6.0,
+          "cache_read_per_million": 0.06,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -234550,6 +236094,14 @@
           "cache_read_per_million": 0.06000000000000001,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 0.8999999999999999,
+          "output_per_million": 4.5,
+          "cache_read_per_million": 0.045,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -234568,6 +236120,14 @@
           "input_per_million": 2.4000000000000004,
           "output_per_million": 12.0,
           "cache_read_per_million": 0.12000000000000002,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.7999999999999998,
+          "output_per_million": 9.0,
+          "cache_read_per_million": 0.09,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -234674,5 +236234,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-28T07:58:03Z"
+  "updated_at": "2026-11-28T20:15:01Z"
 }
