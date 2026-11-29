@@ -3534,6 +3534,22 @@
           "cache_read_per_million": 0.03,
           "cache_write_per_million": 0.3,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-29T07:38:32Z",
+          "input_per_million": 1.0,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.09999999999999999,
+          "cache_write_per_million": 1.25,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-29T07:38:32Z",
+          "input_per_million": 0.25,
+          "output_per_million": 1.25,
+          "cache_read_per_million": 0.03,
+          "cache_write_per_million": 0.3,
+          "request_price": null
         }
       ]
     },
@@ -8990,6 +9006,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-11-29T07:38:32Z",
+          "input_per_million": 15.0,
+          "output_per_million": 75.0,
+          "cache_read_per_million": 1.5,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -10533,6 +10557,22 @@
         },
         {
           "captured_at": "2026-11-28T20:15:01Z",
+          "input_per_million": 1.1,
+          "output_per_million": 5.5,
+          "cache_read_per_million": 0.11000000000000001,
+          "cache_write_per_million": 1.375,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-29T07:38:32Z",
+          "input_per_million": 1.1,
+          "output_per_million": 5.5,
+          "cache_read_per_million": 0.11000000000000001,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-11-29T07:38:32Z",
           "input_per_million": 1.1,
           "output_per_million": 5.5,
           "cache_read_per_million": 0.11000000000000001,
@@ -236232,7 +236272,27 @@
           "request_price": null
         }
       ]
+    },
+    "rtoc|glm-5-4|10 GLM|token|tier(\"standard\", p * 1.4 + c * 4.4 + cr * 0.26)": {
+      "provider_id": "rtoc",
+      "provider_name": "RTOC",
+      "canonical_model": "glm-5-4",
+      "source_model": "glm-5.4",
+      "group": "10 GLM",
+      "billing_mode": "token",
+      "currency": "旋转币",
+      "condition": "tier(\"standard\", p * 1.4 + c * 4.4 + cr * 0.26)",
+      "points": [
+        {
+          "captured_at": "2026-11-29T07:38:32Z",
+          "input_per_million": 30.0,
+          "output_per_million": 30.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        }
+      ]
     }
   },
-  "updated_at": "2026-11-28T20:15:01Z"
+  "updated_at": "2026-11-29T07:38:32Z"
 }
