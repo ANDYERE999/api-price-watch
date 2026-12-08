@@ -3758,6 +3758,22 @@
           "cache_read_per_million": 0.03,
           "cache_write_per_million": 0.3,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-12-08T18:41:36Z",
+          "input_per_million": 1.0,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.09999999999999999,
+          "cache_write_per_million": 1.25,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-12-08T18:41:36Z",
+          "input_per_million": 0.25,
+          "output_per_million": 1.25,
+          "cache_read_per_million": 0.03,
+          "cache_write_per_million": 0.3,
+          "request_price": null
         }
       ]
     },
@@ -9374,6 +9390,22 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-12-08T18:41:36Z",
+          "input_per_million": 15.0,
+          "output_per_million": 75.0,
+          "cache_read_per_million": 1.5,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-12-08T18:41:36Z",
+          "input_per_million": 15.0,
+          "output_per_million": 75.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -11105,6 +11137,14 @@
           "output_per_million": 5.5,
           "cache_read_per_million": 0.11000000000000001,
           "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-12-08T18:41:36Z",
+          "input_per_million": 1.1,
+          "output_per_million": 5.5,
+          "cache_read_per_million": 0.11000000000000001,
+          "cache_write_per_million": 1.375,
           "request_price": null
         }
       ]
@@ -213390,6 +213430,14 @@
           "cache_read_per_million": 0.044,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-12-08T18:41:36Z",
+          "input_per_million": 0.66,
+          "output_per_million": 1.9800000000000002,
+          "cache_read_per_million": 0.022,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -238660,7 +238708,47 @@
           "request_price": null
         }
       ]
+    },
+    "sorux|deepseek-flash|deepseek-official|token|": {
+      "provider_id": "sorux",
+      "provider_name": "SoruxGPT",
+      "canonical_model": "deepseek-flash",
+      "source_model": "deepseek-flash",
+      "group": "deepseek-official",
+      "billing_mode": "token",
+      "currency": "CNY",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-08T18:41:36Z",
+          "input_per_million": 2.0,
+          "output_per_million": 8.0,
+          "cache_read_per_million": 0.04,
+          "cache_write_per_million": null,
+          "request_price": null
+        }
+      ]
+    },
+    "sorux|deepseek-v4-pro|deepseek-official|token|": {
+      "provider_id": "sorux",
+      "provider_name": "SoruxGPT",
+      "canonical_model": "deepseek-v4-pro",
+      "source_model": "deepseek-v4-pro",
+      "group": "deepseek-official",
+      "billing_mode": "token",
+      "currency": "CNY",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-08T18:41:36Z",
+          "input_per_million": 9.0,
+          "output_per_million": 27.0,
+          "cache_read_per_million": 0.299999999997,
+          "cache_write_per_million": null,
+          "request_price": null
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-08T02:13:57Z"
+  "updated_at": "2026-12-08T18:41:36Z"
 }
