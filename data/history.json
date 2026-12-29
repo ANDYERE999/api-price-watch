@@ -4462,6 +4462,22 @@
           "cache_read_per_million": 0.03,
           "cache_write_per_million": 0.3,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 1.0,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.09999999999999999,
+          "cache_write_per_million": 1.25,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 0.25,
+          "output_per_million": 1.25,
+          "cache_read_per_million": 0.03,
+          "cache_write_per_million": 0.3,
+          "request_price": null
         }
       ]
     },
@@ -5309,6 +5325,22 @@
         },
         {
           "captured_at": "2026-12-28T22:37:41Z",
+          "input_per_million": 1.3,
+          "output_per_million": 6.5,
+          "cache_read_per_million": 0.13,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 97.5,
+          "output_per_million": 487.5,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
           "input_per_million": 1.3,
           "output_per_million": 6.5,
           "cache_read_per_million": 0.13,
@@ -11062,6 +11094,14 @@
           "cache_read_per_million": 1.5,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 15.0,
+          "output_per_million": 75.0,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -12046,6 +12086,22 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 5.0,
+          "output_per_million": 25.0,
+          "cache_read_per_million": 0.5,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 5.0,
+          "output_per_million": 25.0,
+          "cache_read_per_million": 0.5,
+          "cache_write_per_million": 6.25,
+          "request_price": null
         }
       ]
     },
@@ -12762,6 +12818,22 @@
           "cache_read_per_million": 0.11000000000000001,
           "cache_write_per_million": 1.375,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 1.1,
+          "output_per_million": 5.5,
+          "cache_read_per_million": 0.11000000000000001,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 1.1,
+          "output_per_million": 5.5,
+          "cache_read_per_million": 0.11000000000000001,
+          "cache_write_per_million": 1.375,
+          "request_price": null
         }
       ]
     },
@@ -13341,6 +13413,22 @@
         },
         {
           "captured_at": "2026-12-28T22:37:41Z",
+          "input_per_million": 97.5,
+          "output_per_million": 487.5,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 6.5,
+          "output_per_million": 32.5,
+          "cache_read_per_million": 0.65,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
           "input_per_million": 97.5,
           "output_per_million": 487.5,
           "cache_read_per_million": null,
@@ -14841,6 +14929,14 @@
           "output_per_million": 5.5,
           "cache_read_per_million": 0.11000000000000001,
           "cache_write_per_million": 1.375,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 1.1,
+          "output_per_million": 5.5,
+          "cache_read_per_million": 0.11000000000000001,
+          "cache_write_per_million": null,
           "request_price": null
         }
       ]
@@ -18010,6 +18106,22 @@
           "cache_read_per_million": 0.30000000000000004,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 3.0,
+          "output_per_million": 15.0,
+          "cache_read_per_million": 0.30000000000000004,
+          "cache_write_per_million": 3.75,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 3.0,
+          "output_per_million": 15.0,
+          "cache_read_per_million": 0.30000000000000004,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -18833,6 +18945,22 @@
         },
         {
           "captured_at": "2026-12-28T22:37:41Z",
+          "input_per_million": 0.66,
+          "output_per_million": 3.3,
+          "cache_read_per_million": 0.066,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 0.66,
+          "output_per_million": 3.3,
+          "cache_read_per_million": 0.066,
+          "cache_write_per_million": 0.8250000000000001,
+          "request_price": null
+        },
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
           "input_per_million": 0.66,
           "output_per_million": 3.3,
           "cache_read_per_million": 0.066,
@@ -218854,6 +218982,14 @@
           "cache_read_per_million": 0.022,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 1.32,
+          "output_per_million": 3.9600000000000004,
+          "cache_read_per_million": 0.044,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -247414,6 +247550,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 1.7999999999999998,
+          "output_per_million": 5.3999999999999995,
+          "cache_read_per_million": 0.05999999999999999,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -249256,7 +249400,447 @@
           "request_price": null
         }
       ]
+    },
+    "api_hub|claude-fable-5|Claude-cc 超高智商|token|": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-fable-5",
+      "source_model": "claude-fable-5",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 10.0,
+          "output_per_million": 50.0,
+          "cache_read_per_million": 1.0,
+          "cache_write_per_million": 12.5,
+          "request_price": null
+        }
+      ]
+    },
+    "api_hub|claude-fable-5-1|Claude-cc 超高智商|token|": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-fable-5-1",
+      "source_model": "claude-fable-5-1",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 10.0,
+          "output_per_million": 50.0,
+          "cache_read_per_million": 0.25,
+          "cache_write_per_million": 12.5,
+          "request_price": null
+        }
+      ]
+    },
+    "api_hub|claude-fable-5-2|Claude-cc 超高智商|token|": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-fable-5-2",
+      "source_model": "claude-fable-5-2",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 8.0,
+          "output_per_million": 40.0,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": 10.0,
+          "request_price": null
+        }
+      ]
+    },
+    "api_hub|claude-haiku-4-5|Claude-cc 超高智商|token|": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-haiku-4-5",
+      "source_model": "claude-haiku-4-5-20251001",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 1.0,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.09999999999999999,
+          "cache_write_per_million": 1.25,
+          "request_price": null
+        }
+      ]
+    },
+    "api_hub|claude-haiku-5-5|Claude-cc 超高智商|token|tokens: 0 - 100000": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-haiku-5-5",
+      "source_model": "claude-haiku-5-5",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "tokens: 0 - 100000",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 0.09999999999999999,
+          "output_per_million": 0.5,
+          "cache_read_per_million": 0.01,
+          "cache_write_per_million": 0.125,
+          "request_price": null
+        }
+      ]
+    },
+    "api_hub|claude-haiku-5-5|Claude-cc 超高智商|token|tokens: 100000 - ∞": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-haiku-5-5",
+      "source_model": "claude-haiku-5-5",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "tokens: 100000 - ∞",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 0.5,
+          "output_per_million": 2.5,
+          "cache_read_per_million": 0.049999999999999996,
+          "cache_write_per_million": 0.625,
+          "request_price": null
+        }
+      ]
+    },
+    "api_hub|claude-opus-4-1|Claude-cc 超高智商|token|": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-opus-4-1",
+      "source_model": "claude-opus-4-1-20250805",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 15.0,
+          "output_per_million": 75.0,
+          "cache_read_per_million": 1.5,
+          "cache_write_per_million": 18.75,
+          "request_price": null
+        }
+      ]
+    },
+    "api_hub|claude-opus-4-20250514|Claude-cc 超高智商|token|": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-opus-4-20250514",
+      "source_model": "claude-opus-4-20250514",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 15.0,
+          "output_per_million": 75.0,
+          "cache_read_per_million": 1.5,
+          "cache_write_per_million": 18.75,
+          "request_price": null
+        }
+      ]
+    },
+    "api_hub|claude-opus-4-5|Claude-cc 超高智商|token|": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-opus-4-5",
+      "source_model": "claude-opus-4-5-20251101",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 5.0,
+          "output_per_million": 25.0,
+          "cache_read_per_million": 0.5,
+          "cache_write_per_million": 6.25,
+          "request_price": null
+        }
+      ]
+    },
+    "api_hub|claude-opus-4-6|Claude-cc 超高智商|token|": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-opus-4-6",
+      "source_model": "claude-opus-4-6",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 5.0,
+          "output_per_million": 25.0,
+          "cache_read_per_million": 0.5,
+          "cache_write_per_million": 6.25,
+          "request_price": null
+        }
+      ]
+    },
+    "api_hub|claude-opus-4-7|Claude-cc 超高智商|token|": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-opus-4-7",
+      "source_model": "claude-opus-4-7",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 5.0,
+          "output_per_million": 25.0,
+          "cache_read_per_million": 0.5,
+          "cache_write_per_million": 6.25,
+          "request_price": null
+        }
+      ]
+    },
+    "api_hub|claude-opus-4-8|Claude-cc 超高智商|token|": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-opus-4-8",
+      "source_model": "claude-opus-4-8",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 5.0,
+          "output_per_million": 25.0,
+          "cache_read_per_million": 0.5,
+          "cache_write_per_million": 6.25,
+          "request_price": null
+        }
+      ]
+    },
+    "api_hub|claude-opus-5|Claude-cc 超高智商|token|": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-opus-5",
+      "source_model": "claude-opus-5",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 5.0,
+          "output_per_million": 25.0,
+          "cache_read_per_million": 0.5,
+          "cache_write_per_million": 6.25,
+          "request_price": null
+        }
+      ]
+    },
+    "api_hub|claude-opus-5-5|Claude-cc 超高智商|token|": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-opus-5-5",
+      "source_model": "claude-opus-5-5",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": 5.0,
+          "request_price": null
+        }
+      ]
+    },
+    "api_hub|claude-opus-5-6|Claude-cc 超高智商|token|": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-opus-5-6",
+      "source_model": "claude-opus-5-6",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 4.0,
+          "output_per_million": 20.0,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": 5.0,
+          "request_price": null
+        }
+      ]
+    },
+    "api_hub|claude-sonnet-4-5|Claude-cc 超高智商|token|": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-sonnet-4-5",
+      "source_model": "claude-sonnet-4-5",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 3.0,
+          "output_per_million": 15.0,
+          "cache_read_per_million": 0.3,
+          "cache_write_per_million": 3.75,
+          "request_price": null
+        }
+      ]
+    },
+    "api_hub|claude-sonnet-4-6|Claude-cc 超高智商|token|": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-sonnet-4-6",
+      "source_model": "claude-sonnet-4-6",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 3.0,
+          "output_per_million": 15.0,
+          "cache_read_per_million": 0.3,
+          "cache_write_per_million": 3.75,
+          "request_price": null
+        }
+      ]
+    },
+    "api_hub|claude-sonnet-5|Claude-cc 超高智商|token|": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-sonnet-5",
+      "source_model": "claude-sonnet-5",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 2.0,
+          "output_per_million": 10.0,
+          "cache_read_per_million": 0.19999999999999998,
+          "cache_write_per_million": 2.5,
+          "request_price": null
+        }
+      ]
+    },
+    "api_hub|claude-sonnet-5-5|Claude-cc 超高智商|token|": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-sonnet-5-5",
+      "source_model": "claude-sonnet-5-5",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 2.0,
+          "output_per_million": 10.0,
+          "cache_read_per_million": 0.09999999999999999,
+          "cache_write_per_million": 2.5,
+          "request_price": null
+        }
+      ]
+    },
+    "api_hub|claude-sonnet-5-5-5|Claude-cc 超高智商|token|": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-sonnet-5-5-5",
+      "source_model": "claude-sonnet-5-5-5",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 3.0,
+          "output_per_million": 15.0,
+          "cache_read_per_million": 0.3,
+          "cache_write_per_million": 3.75,
+          "request_price": null
+        }
+      ]
+    },
+    "api_hub|claude-sonnet-5-6|Claude-cc 超高智商|token|": {
+      "provider_id": "api_hub",
+      "provider_name": "API Hub Asia",
+      "canonical_model": "claude-sonnet-5-6",
+      "source_model": "claude-sonnet-5-6",
+      "group": "Claude-cc 超高智商",
+      "billing_mode": "token",
+      "currency": "USD",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 2.0,
+          "output_per_million": 10.0,
+          "cache_read_per_million": 0.09999999999999999,
+          "cache_write_per_million": 2.5,
+          "request_price": null
+        }
+      ]
+    },
+    "x5m5x|kimi-k3-2-flash|统一分组|token|": {
+      "provider_id": "x5m5x",
+      "provider_name": "x5m5x",
+      "canonical_model": "kimi-k3-2-flash",
+      "source_model": "kimi-k3.2-flash",
+      "group": "统一分组",
+      "billing_mode": "token",
+      "currency": "CNY",
+      "condition": "",
+      "points": [
+        {
+          "captured_at": "2026-12-29T07:19:37Z",
+          "input_per_million": 2.0,
+          "output_per_million": null,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-28T22:37:41Z"
+  "updated_at": "2026-12-29T07:19:37Z"
 }
