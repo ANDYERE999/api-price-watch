@@ -4590,6 +4590,22 @@
           "cache_read_per_million": 0.03,
           "cache_write_per_million": 0.3,
           "request_price": null
+        },
+        {
+          "captured_at": "2027-01-02T06:39:44Z",
+          "input_per_million": 1.0,
+          "output_per_million": 5.0,
+          "cache_read_per_million": 0.09999999999999999,
+          "cache_write_per_million": 1.25,
+          "request_price": null
+        },
+        {
+          "captured_at": "2027-01-02T06:39:44Z",
+          "input_per_million": 0.25,
+          "output_per_million": 1.25,
+          "cache_read_per_million": 0.03,
+          "cache_write_per_million": 0.3,
+          "request_price": null
         }
       ]
     },
@@ -5525,6 +5541,22 @@
         },
         {
           "captured_at": "2027-01-01T19:58:22Z",
+          "input_per_million": 97.5,
+          "output_per_million": 487.5,
+          "cache_read_per_million": null,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2027-01-02T06:39:44Z",
+          "input_per_million": 1.3,
+          "output_per_million": 6.5,
+          "cache_read_per_million": 0.13,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2027-01-02T06:39:44Z",
           "input_per_million": 97.5,
           "output_per_million": 487.5,
           "cache_read_per_million": null,
@@ -11382,6 +11414,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2027-01-02T06:39:44Z",
+          "input_per_million": 15.0,
+          "output_per_million": 75.0,
+          "cache_read_per_million": 1.5,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -12462,6 +12502,22 @@
           "cache_read_per_million": 0.5,
           "cache_write_per_million": 6.25,
           "request_price": null
+        },
+        {
+          "captured_at": "2027-01-02T06:39:44Z",
+          "input_per_million": 5.0,
+          "output_per_million": 25.0,
+          "cache_read_per_million": 0.5,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2027-01-02T06:39:44Z",
+          "input_per_million": 5.0,
+          "output_per_million": 25.0,
+          "cache_read_per_million": 0.5,
+          "cache_write_per_million": 6.25,
+          "request_price": null
         }
       ]
     },
@@ -13306,6 +13362,22 @@
           "cache_read_per_million": 0.11000000000000001,
           "cache_write_per_million": 1.375,
           "request_price": null
+        },
+        {
+          "captured_at": "2027-01-02T06:39:44Z",
+          "input_per_million": 1.1,
+          "output_per_million": 5.5,
+          "cache_read_per_million": 0.11000000000000001,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2027-01-02T06:39:44Z",
+          "input_per_million": 1.1,
+          "output_per_million": 5.5,
+          "cache_read_per_million": 0.11000000000000001,
+          "cache_write_per_million": 1.375,
+          "request_price": null
         }
       ]
     },
@@ -13976,6 +14048,14 @@
           "input_per_million": 6.5,
           "output_per_million": 32.5,
           "cache_read_per_million": 0.65,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2027-01-02T06:39:44Z",
+          "input_per_million": 97.5,
+          "output_per_million": 487.5,
+          "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
         }
@@ -15561,6 +15641,14 @@
           "output_per_million": 5.5,
           "cache_read_per_million": 0.11000000000000001,
           "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2027-01-02T06:39:44Z",
+          "input_per_million": 1.1,
+          "output_per_million": 5.5,
+          "cache_read_per_million": 0.11000000000000001,
+          "cache_write_per_million": 1.375,
           "request_price": null
         }
       ]
@@ -18826,6 +18914,22 @@
           "cache_read_per_million": 0.30000000000000004,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2027-01-02T06:39:44Z",
+          "input_per_million": 3.0,
+          "output_per_million": 15.0,
+          "cache_read_per_million": 0.30000000000000004,
+          "cache_write_per_million": 3.75,
+          "request_price": null
+        },
+        {
+          "captured_at": "2027-01-02T06:39:44Z",
+          "input_per_million": 3.0,
+          "output_per_million": 15.0,
+          "cache_read_per_million": 0.30000000000000004,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -19765,6 +19869,30 @@
           "output_per_million": 3.3,
           "cache_read_per_million": 0.066,
           "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2027-01-02T06:39:44Z",
+          "input_per_million": 0.66,
+          "output_per_million": 3.3,
+          "cache_read_per_million": 0.066,
+          "cache_write_per_million": 0.8250000000000001,
+          "request_price": null
+        },
+        {
+          "captured_at": "2027-01-02T06:39:44Z",
+          "input_per_million": 0.66,
+          "output_per_million": 3.3,
+          "cache_read_per_million": 0.066,
+          "cache_write_per_million": null,
+          "request_price": null
+        },
+        {
+          "captured_at": "2027-01-02T06:39:44Z",
+          "input_per_million": 0.66,
+          "output_per_million": 3.3,
+          "cache_read_per_million": 0.066,
+          "cache_write_per_million": 0.8250000000000001,
           "request_price": null
         }
       ]
@@ -248686,6 +248814,14 @@
           "cache_read_per_million": null,
           "cache_write_per_million": null,
           "request_price": null
+        },
+        {
+          "captured_at": "2027-01-02T06:39:44Z",
+          "input_per_million": 1.7999999999999998,
+          "output_per_million": 5.3999999999999995,
+          "cache_read_per_million": 0.05999999999999999,
+          "cache_write_per_million": null,
+          "request_price": null
         }
       ]
     },
@@ -251770,5 +251906,5 @@
       ]
     }
   },
-  "updated_at": "2027-01-01T19:58:22Z"
+  "updated_at": "2027-01-02T06:39:44Z"
 }
